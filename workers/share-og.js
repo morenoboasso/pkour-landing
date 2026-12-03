@@ -6,6 +6,7 @@
  *   /tricks/:id -> BE GET /share/tricks/:id (HTML + OG)
  *   /events/:id -> BE GET /share/events/:id (HTML + OG)
  *   /jams/:id   -> BE GET /share/jams/:id   (HTML + OG)
+ *   /users/:id  -> BE GET /share/users/:id  (HTML + OG, public profiles only)
  *   everything else -> origin (GitHub Pages), with long cache for static assets
  *
  * Deploy (dashboard or wrangler):
@@ -27,7 +28,7 @@
 const BE_SHARE_ORIGIN =
   'https://pkour-be-513506522652.europe-west1.run.app';
 
-const SHARE_PATH = /^\/(spots|tricks|events|jams)\/([^/]+)\/?$/;
+const SHARE_PATH = /^\/(spots|tricks|events|jams|users)\/([^/]+)\/?$/;
 const STATIC_ASSET =
   /^\/(assets\/|favicon\.|og-default\.png|robots\.txt|sitemap\.xml|.*\.(webp|png|svg|ico|jpg|jpeg|woff2?|css|js)$)/i;
 
