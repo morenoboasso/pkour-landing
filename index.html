@@ -135,8 +135,22 @@
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     padding: 20px 40px; display: flex; align-items: center; justify-content: space-between;
-    background: linear-gradient(to bottom, rgba(8,12,12,0.95), transparent);
-    backdrop-filter: blur(8px);
+    /* Glass */
+    background: linear-gradient(180deg, rgba(14,24,24,0.55), rgba(8,12,12,0.35));
+    -webkit-backdrop-filter: blur(18px) saturate(170%);
+    backdrop-filter: blur(18px) saturate(170%);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+    transition: padding 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  nav.scrolled {
+    padding-top: 12px; padding-bottom: 12px;
+    background: linear-gradient(180deg, rgba(14,24,24,0.72), rgba(8,12,12,0.55));
+    border-bottom-color: rgba(26,154,156,0.22);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35);
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    nav, nav.scrolled { background: rgba(8,12,12,0.94); }
   }
   .nav-left { display: flex; align-items: center; gap: 12px; }
   .nav-right { display: flex; align-items: center; gap: 12px; }
@@ -1074,6 +1088,18 @@ function wireCollabLinks(t) {
   });
   document.querySelectorAll('.collab-addr').forEach((el) => { el.textContent = addr; });
 }
+
+// ─── Glass nav: stronger glass once the page is scrolled ────────────────
+(function () {
+  const nav = document.querySelector('nav');
+  if (!nav) return;
+  let ticking = false;
+  const update = () => { nav.classList.toggle('scrolled', window.scrollY > 24); ticking = false; };
+  window.addEventListener('scroll', () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+})();
 
 // ─── Init ────────────────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
