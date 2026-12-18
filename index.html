@@ -216,6 +216,8 @@
   .feature-icon { width: 52px; height: 52px; background: rgba(18,104,105,0.15); border: 1px solid rgba(18,104,105,0.3); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-bottom: 24px; }
   .feature-num { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 11px; color: var(--text-muted); letter-spacing: 1.5px; margin-bottom: 10px; }
   .feature-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; letter-spacing: 1px; margin-bottom: 12px; color: var(--text); font-weight: normal; }
+  .feature-more { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 600; color: var(--accent-bright); text-decoration: none; }
+  .feature-more:hover { text-decoration: underline; }
   .feature-desc { font-size: 14px; line-height: 1.7; color: var(--text-dim); }
 
   /* SCREENSHOTS */
@@ -346,7 +348,7 @@
 
   /* FOOTER */
   footer { background: var(--bg2); border-top: 1px solid var(--border); padding: 60px 80px 40px; }
-  .footer-container { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 48px; margin-bottom: 40px; }
+  .footer-container { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 40px; }
   .footer-brand-col { display: flex; flex-direction: column; gap: 16px; }
   .footer-tagline { font-size: 14px; color: var(--text-dim); line-height: 1.6; max-width: 280px; }
   .footer-links-col, .footer-contact-col { display: flex; flex-direction: column; gap: 12px; }
@@ -387,7 +389,8 @@
     nav { padding: 16px 24px; }
     nav .nav-left img { width: 80px; height: auto; }
     footer { padding: 40px 24px; }
-    .footer-container { grid-template-columns: 1fr; gap: 32px; }
+    .footer-container { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .footer-brand-col { grid-column: 1 / -1; }
     .screenshots-track { justify-content: flex-start; padding-left: calc(50% - 130px); padding-right: calc(50% - 130px); }
     .carousel-dots { display: flex; }
     .screenshot-phone { width: 260px; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); opacity: 0.5; transform: scale(0.9); }
@@ -457,9 +460,9 @@
   <h2 class="section-title" data-i18n="feat_title">Ogni strumento<br>che ti serve</h2>
   <p class="section-sub" data-i18n="feat_sub">Pensata per chi inizia e per chi allena da anni.</p>
   <div class="features-grid">
-    <div class="feature-card"><div class="feature-num">01</div><div class="feature-icon">🗺️</div><h3 class="feature-title" data-i18n="f1t">Mappa Spot</h3><p class="feature-desc" data-i18n="f1d">Trova spot reali vicino a te, con foto e recensioni. Puoi anche indicare che ti stai allenando e vedere se c’è già qualcuno attivo nello spot.</p></div>
-    <div class="feature-card"><div class="feature-num">02</div><div class="feature-icon">🗓️</div><h3 class="feature-title" data-i18n="f_comm_t">Community</h3><p class="feature-desc" data-i18n="f_comm_d">Scopri eventi e jam vicino a te, creali, tienili nella tua lista oppure condividili.</p></div>
-    <div class="feature-card"><div class="feature-num">03</div><div class="feature-icon">📚</div><h3 class="feature-title" data-i18n="f2t">Enciclopedia Tricks</h3><p class="feature-desc" data-i18n="f2d">Una raccolta di movimenti con difficoltà, tag e video tutorial. Tieni traccia di cosa stai imparando e di cosa hai già completato.</p></div>
+    <div class="feature-card"><div class="feature-num">01</div><div class="feature-icon">🗺️</div><h3 class="feature-title" data-i18n="f1t">Mappa Spot</h3><p class="feature-desc" data-i18n="f1d">Trova spot reali vicino a te, con foto e recensioni. Puoi anche indicare che ti stai allenando e vedere se c’è già qualcuno attivo nello spot.</p><a class="feature-more topic-link" href="/parkour-spot" data-href-it="/parkour-spot" data-href-en="/en/parkour-spots" data-i18n="feat_more">Scopri di più →</a></div>
+    <div class="feature-card"><div class="feature-num">02</div><div class="feature-icon">🗓️</div><h3 class="feature-title" data-i18n="f_comm_t">Community</h3><p class="feature-desc" data-i18n="f_comm_d">Scopri eventi e jam vicino a te, creali, tienili nella tua lista oppure condividili.</p><a class="feature-more topic-link" href="/eventi-parkour" data-href-it="/eventi-parkour" data-href-en="/en/parkour-events" data-i18n="feat_more">Scopri di più →</a></div>
+    <div class="feature-card"><div class="feature-num">03</div><div class="feature-icon">📚</div><h3 class="feature-title" data-i18n="f2t">Enciclopedia Tricks</h3><p class="feature-desc" data-i18n="f2d">Una raccolta di movimenti con difficoltà, tag e video tutorial. Tieni traccia di cosa stai imparando e di cosa hai già completato.</p><a class="feature-more topic-link" href="/tutorial-parkour" data-href-it="/tutorial-parkour" data-href-en="/en/parkour-tutorials" data-i18n="feat_more">Scopri di più →</a></div>
     <div class="feature-card"><div class="feature-num">04</div><div class="feature-icon">🎥</div><h3 class="feature-title" data-i18n="f3t">Progress Tracker</h3><p class="feature-desc" data-i18n="f3d">Registra i tuoi tentativi in video sul telefono e rivedi i progressi di ogni trick nel tempo.</p></div>
     <div class="feature-card"><div class="feature-num">05</div><div class="feature-icon">👤</div><h3 class="feature-title" data-i18n="f6t">Profilo Atleta</h3><p class="feature-desc" data-i18n="f6d">I tuoi spot salvati e creati, le jam e gli eventi a cui partecipi. Il tuo spazio nella community parkour.</p></div>
   </div>
@@ -600,6 +603,12 @@
       <p class="footer-tagline" data-i18n="footer_tagline">L'app per trovare spot, eventi e jam e allenarti con la community.</p>
     </div>
     <div class="footer-links-col">
+      <h3 class="footer-heading" data-i18n="footer_explore">Esplora</h3>
+      <a href="/parkour-spot" class="footer-link topic-link" data-href-it="/parkour-spot" data-href-en="/en/parkour-spots" data-i18n="footer_spots">Parkour spot</a>
+      <a href="/eventi-parkour" class="footer-link topic-link" data-href-it="/eventi-parkour" data-href-en="/en/parkour-events" data-i18n="footer_events">Eventi e jam</a>
+      <a href="/tutorial-parkour" class="footer-link topic-link" data-href-it="/tutorial-parkour" data-href-en="/en/parkour-tutorials" data-i18n="footer_tutorials">Tutorial parkour</a>
+    </div>
+    <div class="footer-links-col">
       <h3 class="footer-heading" data-i18n="footer_legal">Legal</h3>
       <a href="privacy-policy.html" class="footer-link" title="Leggi la Privacy Policy di PKour" data-i18n-title="link_privacy" data-i18n="footer_privacy">Privacy Policy</a>
       <a href="terms-conditions.html" class="footer-link" title="Leggi i Termini di Servizio di PKour" data-i18n-title="link_terms" data-i18n="footer_terms">Terms of Service</a>
@@ -704,7 +713,7 @@ const T = {
     collab3t:"Partnership", collab3d:"Brand, palestre, associazioni ed enti: costruiamo una partnership su misura per il mondo del parkour.",
     collab_write:"Scrivici →", collab_btn:"Scrivici una mail", collab_note:"Ti rispondiamo a",
     collab_subj_collab:"Collab con PKour", collab_subj_events:"Evento su PKour", collab_subj_partnership:"Partnership con PKour", collab_subj_general:"Collaborazione con PKour",
-    footer_legal:"Legal", footer_privacy:"Privacy Policy", footer_terms:"Terms of Service", footer_delete:"Elimina account", footer_contact:"Contact", footer_collab:"Collabora con noi",
+    footer_legal:"Legal", footer_privacy:"Privacy Policy", footer_terms:"Terms of Service", footer_delete:"Elimina account", footer_contact:"Contact", footer_collab:"Collabora con noi", footer_explore:"Esplora", footer_spots:"Parkour spot", footer_events:"Eventi e jam", footer_tutorials:"Tutorial parkour", feat_more:"Scopri di più →",
     footer:"© 2026 PKour by Moreno Boasso.",
     doc_title:"PKour — L'app per trovare Parkour Spot",
     doc_desc:"PKour è l'app per trovare parkour spot vicino a te: mappa, eventi e jam, tricks, progressi e profilo atleta."
@@ -761,7 +770,7 @@ const T = {
     collab3t:"Partnerships", collab3d:"Brands, gyms, associations and organisations: let's build a tailored partnership for the parkour world.",
     collab_write:"Get in touch →", collab_btn:"Send us an email", collab_note:"We'll get back to you at",
     collab_subj_collab:"Collab with PKour", collab_subj_events:"Event on PKour", collab_subj_partnership:"Partnership with PKour", collab_subj_general:"Working with PKour",
-    footer_legal:"Legal", footer_privacy:"Privacy Policy", footer_terms:"Terms of Service", footer_delete:"Delete Account", footer_contact:"Contact", footer_collab:"Work with us",
+    footer_legal:"Legal", footer_privacy:"Privacy Policy", footer_terms:"Terms of Service", footer_delete:"Delete Account", footer_contact:"Contact", footer_collab:"Work with us", footer_explore:"Explore", footer_spots:"Parkour spots", footer_events:"Events & jams", footer_tutorials:"Parkour tutorials", feat_more:"Learn more →",
     footer:"© 2026 PKour by Moreno Boasso.",
     doc_title:"PKour — The App to Find Parkour Spots",
     doc_desc:"PKour is the app to find parkour spots near you: map, events and jams, tricks, progress and athlete profile."
@@ -770,7 +779,8 @@ const T = {
 
 // Detect browser locale
 const browserLang = (navigator.language || 'en').toLowerCase();
-let lang = browserLang.startsWith('it') ? 'it' : 'en';
+const urlLang = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+let lang = (urlLang || browserLang).startsWith('it') ? 'it' : 'en';
 
 // ─── Store launch gate ───────────────────────────────────────────────────
 // Metti true per previeware i pulsanti store prima del 1 settembre.
@@ -900,6 +910,7 @@ function applyLang(l) {
   const langSelect = document.getElementById('langSelect');
   if (langSelect) langSelect.value = l;
   wireCollabLinks(t);
+  document.querySelectorAll('.topic-link').forEach((a) => { a.href = a.dataset['href' + (l === 'it' ? 'It' : 'En')]; });
   const formMsg = document.getElementById('formMsg');
   if (formMsg && !formMsg.classList.contains('success') && !formMsg.classList.contains('error')) {
     formMsg.textContent = t.form_note;

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pkour.it/</loc>
     <lastmod>2026-04-29</lastmod>
@@ -23,5 +23,59 @@
     <lastmod>2026-04-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pkour.it/parkour-spot</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pkour.it/parkour-spot"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pkour.it/en/parkour-spots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pkour.it/en/parkour-spots"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pkour.it/en/parkour-spots</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pkour.it/parkour-spot"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pkour.it/en/parkour-spots"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pkour.it/en/parkour-spots"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pkour.it/eventi-parkour</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pkour.it/eventi-parkour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pkour.it/en/parkour-events"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pkour.it/en/parkour-events"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pkour.it/en/parkour-events</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pkour.it/eventi-parkour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pkour.it/en/parkour-events"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pkour.it/en/parkour-events"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pkour.it/tutorial-parkour</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pkour.it/tutorial-parkour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pkour.it/en/parkour-tutorials"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pkour.it/en/parkour-tutorials"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://pkour.it/en/parkour-tutorials</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pkour.it/tutorial-parkour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pkour.it/en/parkour-tutorials"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pkour.it/en/parkour-tutorials"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
