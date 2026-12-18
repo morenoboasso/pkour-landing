@@ -61,3 +61,11 @@ Se l’URL Cloud Run del BE cambia, aggiorna `BE_SHARE_ORIGIN` in `share-og.js`.
 ### Fallback senza Worker
 
 Finché il Worker non è attivo, GitHub Pages continua a servire [`404.html`](404.html) (preview via JS). Le preview social restano generiche (`og-default.png`) finché non c’è il proxy.
+
+## SEO
+
+- Pagine tematiche statiche (IT/EN), generate da `tools/build-seo-pages.py`:
+  `/parkour-spot`, `/eventi-parkour`, `/tutorial-parkour`, `/en/parkour-spots`, `/en/parkour-events`, `/en/parkour-tutorials`.
+- Pagine contenuto dinamiche (`/spots|tricks|events|jams/:id`) dal BE: **indicizzabili** solo se pubbliche
+  (spot approvati, tutti i trick, eventi/jam approvati e non finiti); pending e profili utente restano `noindex`.
+- Sitemap: `sitemap.xml` (statiche) + `sitemap-content.xml` (dinamica, Worker → BE `/share/sitemap.xml`).

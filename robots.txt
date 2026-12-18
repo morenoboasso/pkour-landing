@@ -3,3 +3,4 @@ Allow: /
 Disallow: /review.html
 
 Sitemap: https://pkour.it/sitemap.xml
+Sitemap: https://pkour.it/sitemap-content.xml
